@@ -1,0 +1,3 @@
+# Copy this to terraform.tfvars and customize as needed
+region = "us-east-1"
+name   = "demo-eks"
